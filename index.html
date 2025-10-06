@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Tea Leaf</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!-- nav bar-->
+    
+<nav class="navbar navbar-expand-lg bg-warning fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white fw-bold" href="#">THE TEA LEAF</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#carouselExampleCaptions">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#order">Orders</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Deals
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#location" aria-disabled="true">Location</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- carousel-->
+ <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./carousel1.jpg" class="d-block w-100 img-fluid" alt="image1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-white">Traditional Tea</h5>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./carousel2.jpg" class="d-block w-100 img-fluid" alt="image2">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 >Herbal Tea</h5>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./carousel3.jpg" class="d-block w-100 img-fluid" alt="image3">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Indian Tea </h5>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- orders-->
+<section class="container text-center py-5" id="order">
+
+  <h2 class="text-center"> Order Your Tea Now..!</h2>
+    <div class="row">
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+<div class="card h-100 w-100">
+  <img src="./2 masala chai.jpg" class="card-img-top img-fluid" alt="masala chai" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Masala Chai</h3>
+    <p class="card-text ">Premium Masala Chai</p>
+     <h5 class="card-title text-danger">Rs:120.00 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+             </div>
+ <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+     
+     <div class="card h-100 w-100">
+  <img src="./traditional1 kashmiri kahwa.jpg" class="card-img-top img-fluid" alt="kashmiri kahwa" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Kashmiri Kahwa</h3>
+    <p class="card-text">Premium Kashmiri Kahwa</p>
+    <h5 class="card-title text-danger">Rs:250.00 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+     </div>
+  <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+    <div class="card h-100 w-100">
+  <img src="./ginger.jpg" class="card-img-top img-fluid" alt="ginger tea" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title"> Ginger Tea</h3>
+    <p class="card-text">Traditional Ginger Tea</p>
+    <h5 class="card-title text-danger">Rs:90.00 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+  </div>
+    </div>
+<div class="row my-2">
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+        <div class="card h-100 w-100">
+  <img src="./hibiscus.jpg" class="card-img-top img-fluid" alt="hibiscus" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Hibiscus Tea</h3>
+    <p class="card-text">Herbal Tea</p>
+     <h5 class="card-title text-danger">Rs:110 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>    
+        </div>
+ <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+<div class="card h-100 w-100">
+  <img src="./peppermint.jpg" class="card-img-top img-fluid" alt="peppermint" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Peppermint Tea</h3>
+    <p class="card-text">Refreshing Peppermint Tea</p>
+     <h5 class="card-title text-danger">Rs:100 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+
+ </div>
+  <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+<div class="card h-100 w-100">
+  <img src="./dandelion.jpg" class="card-img-top img-fluid" alt="dandelion" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Dandelion  Tea</h3>
+    <p class="card-text">Detoxifying Dandelion Tea</p>
+     <h5 class="card-title text-danger">Rs:190 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>    
+</div>
+    </div>
+    <div class="row my-2">
+        <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+            <div class="card h-100 w-100">
+  <img src="./darjeeling tea.jpg" class="card-img-top img-fluid" alt="darjeeling" loading="lazy ">
+  <div class="card-body">
+    <h3 class="card-title">Darjeeling Tea</h3>
+    <p class="card-text">Unique Darjeeling Tea</p>
+     <h5 class="card-title text-danger">Rs:220</h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div> </div>
+<div class="col-12 col-sm-6 col-md-4 mb-4">
+
+    <div class="card h-100 w-100">
+  <img src="./138213edc081dd9636b85461ff07b20c.jpg" class="card-img-top img-fluid" alt="assam" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Assam Tea</h3>
+    <p class="card-text">Assam Black Tea</p>
+     <h5 class="card-title text-danger">Rs:150</h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+ </div>
+  <div class="col-12 col-sm-6 col-md-4 mb-4">
+
+    <div class="card h-100 w-100">
+  <img src="./rooibos vannila bled.jpg" class="card-img-top img-fluid" alt="rooibos" loading="lazy">
+  <div class="card-body">
+    <h3 class="card-title">Rooibos Tea</h3>
+    <p class="card-text">Rooibos Vannila Blend</p>
+     <h5 class="card-title text-danger">Rs:250 </h5>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div> </div>
+    </div>
+</div>
+<!--footer-->
+<div class="container-fluid bg-warning" id="location">
+  <div class="row">
+    <h1 class="text-center">Location</h1>
+    <div class="col-12 col-md-6 text-white">
+
+<h3 class="text-white">THE TEA LEAF </h3>
+<h4>Kochi</h4>
+<h4>Kerala</h4>
+<p>Tel:0936781</p>
+<p>Email: thetealeaf@gmail.com</p>
+<p>Website: www.thetealeaf.com</p>
+    </div>
+     <div class="col-12 col-md-6">
+      <div class="ratio ratio-16x9">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15657.891493822053!2d75.88031637871067!3d11.15258150000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba6502f41ef4e8b%3A0xf4c653a7548cccd!2sKinfra%20Techno%20Industrial%20Park!5e0!3m2!1sen!2sin!4v1759686809256!5m2!1sen!2sin" width="450" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </div>
+  </div>
+</div>
+</div>
+
+
+    <!-- links-->
+     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+     <script src="/bootstrap.js"></script>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html> 
